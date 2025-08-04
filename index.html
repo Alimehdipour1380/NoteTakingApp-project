@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📒 برنامه یادداشت</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>📒 یادداشت‌ها</h1>
+        </header>
+        <div class="controls">
+            <input type="text" id="note-title" placeholder="عنوان یادداشت..." />
+            <textarea id="note-content" placeholder="متن یادداشت..."></textarea>
+            <select id="note-category">
+                <option value="عمومی">عمومی</option>
+                <option value="کار">کار</option>
+                <option value="شخصی">شخصی</option>
+                <option value="مطالعه">مطالعه</option>
+            </select>
+            <button id="add-note">➕ افزودن یادداشت</button>
+        </div>
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="جستجوی یادداشت..." />
+        </div>
+        <div id="notes-list" class="notes-list"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
